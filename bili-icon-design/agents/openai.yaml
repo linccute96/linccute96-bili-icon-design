@@ -1,0 +1,6 @@
+interface:
+  display_name: "Bili Icon Design"
+  short_description: "生成 B 站风格活动图标 Prompt 与图片"
+  default_prompt: "Use $bili-icon-design to generate a Bilibili-style icon prompt for an app activity."
+policy:
+  allow_implicit_invocation: true
